@@ -2,7 +2,7 @@ from gpiozero import LED, Button, PWMOutputDevice
 from time import sleep
 from random import choice
 from queue import Queue, Empty
-5.
+
 # -----------------------------
 # SET UP LEDs
 # -----------------------------
